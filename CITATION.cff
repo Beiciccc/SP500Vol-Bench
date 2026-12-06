@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "SP500Vol-Bench"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Kun
+    affiliation: "School of Computer Science, University of Leeds"
+  - family-names: Xia
+    given-names: Chunwei
+    affiliation: "School of Computer Science, University of Leeds"
+repository-code: "https://github.com/Beiciccc/SP500Vol-Bench"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "SP500Vol-Bench: A Point-in-Time Benchmark and Identity-Controlled Audit of Disclosure-Based Volatility Forecasting"
+  authors:
+    - family-names: Zhang
+      given-names: Kun
+      affiliation: "School of Computer Science, University of Leeds"
+    - family-names: Xia
+      given-names: Chunwei
+      affiliation: "School of Computer Science, University of Leeds"
+  collection-title: "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  conference:
+    name: "The 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+    city: "Montréal"
+    country: CA
+    date-start: 2027-02-16
+    date-end: 2027-02-23
+  publisher:
+    name: "AAAI Press"
+  year: 2027
