@@ -1,0 +1,29 @@
+
+=== Diebold-Mariano vs A2_har_rv (dataset=full, disclosure=long_form, split=test) ===
+Positive DM = challenger WORSE than baseline. p<0.05 = significant.
+
+--- B1_bow_ridge vs A2_har_rv ---
+  h= 5: DM=+5.783 p=0.0000  ** p<0.01  -> B1_bow_ridge WORSE   MAE(C/B)=0.1324/0.1058
+  h=10: DM=+4.908 p=0.0000  ** p<0.01  -> B1_bow_ridge WORSE   MAE(C/B)=0.1177/0.0907
+  h=20: DM=+4.631 p=0.0000  ** p<0.01  -> B1_bow_ridge WORSE   MAE(C/B)=0.1020/0.0764
+
+--- B2_tfidf_ridge vs A2_har_rv ---
+  h= 5: DM=+13.643 p=0.0000  ** p<0.01  -> B2_tfidf_ridge WORSE   MAE(C/B)=0.1177/0.1058
+  h=10: DM=+13.451 p=0.0000  ** p<0.01  -> B2_tfidf_ridge WORSE   MAE(C/B)=0.1061/0.0907
+  h=20: DM=+11.859 p=0.0000  ** p<0.01  -> B2_tfidf_ridge WORSE   MAE(C/B)=0.0934/0.0764
+
+--- B3_lm_linear vs A2_har_rv ---
+  h= 5: DM=+15.265 p=0.0000  ** p<0.01  -> B3_lm_linear WORSE   MAE(C/B)=0.1202/0.1058
+  h=10: DM=+15.433 p=0.0000  ** p<0.01  -> B3_lm_linear WORSE   MAE(C/B)=0.1084/0.0907
+  h=20: DM=+13.349 p=0.0000  ** p<0.01  -> B3_lm_linear WORSE   MAE(C/B)=0.0939/0.0764
+
+--- B4_lm_features vs A2_har_rv ---
+  h= 5: DM=+16.422 p=0.0000  ** p<0.01  -> B4_lm_features WORSE   MAE(C/B)=0.1227/0.1058
+  h=10: DM=+15.782 p=0.0000  ** p<0.01  -> B4_lm_features WORSE   MAE(C/B)=0.1097/0.0907
+  h=20: DM=+13.897 p=0.0000  ** p<0.01  -> B4_lm_features WORSE   MAE(C/B)=0.0952/0.0764
+
+--- C4_longformer vs A2_har_rv ---
+  h= 5: DM=+13.229 p=0.0000  ** p<0.01  -> C4_longformer WORSE   MAE(C/B)=0.1175/0.1058
+  h=10: DM=+14.842 p=0.0000  ** p<0.01  -> C4_longformer WORSE   MAE(C/B)=0.1080/0.0907
+  h=20: DM=+13.489 p=0.0000  ** p<0.01  -> C4_longformer WORSE   MAE(C/B)=0.0950/0.0764
+

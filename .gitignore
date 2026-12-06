@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# uv
+uv.lock.bak
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+._*
+Thumbs.db
+
+# Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Data. Raw filings, parsed text, market data and everything derived from CRSP
+# stay local; only the READMEs and the .gitkeep markers are tracked.
+data/raw/*
+data/interim/*
+data/market/*
+data/processed/*
+data/universe/*
+data/external/*
+data/sample/*
+data/second-domain/
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/market/.gitkeep
+!data/processed/.gitkeep
+!data/universe/README.md
+!data/sample/.gitkeep
+
+# Run outputs. Per-run predictions carry CRSP-derived labels, and the run
+# directories also hold model checkpoints.
+results/runs/
+results/figures/
+results/e1_llm_forecast/
+results/second_domain/
+results/anon/
+results/hpo/
+results/cost_logs/
+results/tables/*.parquet
+
+# Third-party VIX series that scripts/analysis/vix_control.py reads after a
+# download from FRED; it is not redistributed.
+results/tables/_vix_daily_raw.csv
+results/tables/_vix_daily.csv
+
+# Model weights
+**/checkpoints/
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Local notes
+NOTES.md
+SCRATCH.md

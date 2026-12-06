@@ -1,0 +1,64 @@
+# Tags of the dated specification records of SP500Vol-Bench
+#
+# The analyses were developed in a private working repository, where a git tag
+# pinned each dated specification record at the moment it was fixed. This file
+# lists those tags with the commit each one points to and the dates involved.
+# The commits are not part of this repository's history, so the hashes below
+# do not resolve here; the file records when each record was fixed.
+#
+# The records in configs/ are English translations of the records as last
+# revised. A section added after a record's last tag carries its own date and
+# states that it was written after the statistics. Labels and attributions from
+# the internal review were replaced with neutral wording, and the motivations
+# taken from it are paraphrased. Specified fields, thresholds and branches are
+# unchanged. Three copies also carry bracketed release notes, marked as such
+# (configs/prereg_maec_audit.md, configs/prereg_elicitation_fairness.md and
+# results/HPO_ARM_SPEC.md).
+#
+# Columns: tag name, the commit it pins (abbreviated), that commit's date, and
+# the tag date. Only hpo-prereg-v1.0 and hpo-prereg-v1.1 are annotated tags,
+# which record a tag date of their own (2026-07-13 and 2026-07-14). The other
+# 19 are lightweight tags, which store no date, so their "tagged" value is the
+# commit date.
+#
+# tag                      commit     commit date  tagged
+  hpo-prereg-v1.0          0ae69461   2026-07-13   2026-07-13
+  hpo-prereg-v1.1          cf284ef9   2026-07-14   2026-07-14
+  prereg-rfa-v1.0          acbcd3fa   2026-07-15   2026-07-15
+  prereg-rfa-v1.1          9c900cb8   2026-07-15   2026-07-15
+  prereg-rfa-v1.2          11132fab   2026-07-15   2026-07-15
+  hpo-pretest-v1.0         4894113e   2026-07-15   2026-07-15
+  prereg-maec-v1.0         502652f2   2026-07-15   2026-07-15
+  prereg-maec-v1.1         6d236503   2026-07-15   2026-07-15
+  prereg-maec-v1.2         6e4586d6   2026-07-15   2026-07-15
+  prereg-cd-v1.0           e495ceeb   2026-07-15   2026-07-15
+  prereg-ea-v1.0           429526b7   2026-07-15   2026-07-15
+  prereg-ea-v1.1           f9fbbbc1   2026-07-15   2026-07-15
+  prereg-ea-v1.2           f8d85931   2026-07-15   2026-07-15
+  prereg-ea-v1.3           ff2959d2   2026-07-15   2026-07-15
+  prereg-h-v1.0            3fa360b6   2026-07-16   2026-07-16
+  prereg-ea-v1.4           6013d7a3   2026-07-16   2026-07-16
+  prereg-ea-v1.5           08778e91   2026-07-16   2026-07-16
+  prereg-ea-v1.6           8650901f   2026-07-16   2026-07-16
+  prereg-rfa-v1.3          e7ff4043   2026-07-16   2026-07-16
+  prereg-ef-v1.0           c4aa2e87   2026-07-17   2026-07-17
+  prereg-ef-v1.1           c1cf2d31   2026-07-17   2026-07-17
+
+# 21 tags: 20 dated specification records in seven families and one pre-test protocol
+# (hpo-pretest-v1.0). None of these tags was renamed or re-pointed. For the 19
+# lightweight tags git keeps no date of writing, so their dates are those of the
+# commits they pin.
+#
+# prereg-ef-v1.1 pins both v1.1 revisions of configs/prereg_elicitation_fairness.md.
+# The heading of the second revision is dated 2026-07-18, one day after the date
+# of the commit the tag pins.
+#
+# Family        Record in this repository
+# hpo-prereg    configs/hpo_arm.yaml, results/HPO_ARM_SPEC.md
+# hpo-pretest   configs/pretest_evaluation_protocol.md
+# prereg-rfa    configs/prereg_residual_family_audit.md
+# prereg-maec   configs/prereg_maec_audit.md
+# prereg-cd     configs/prereg_mechanism_and_labels.md
+# prereg-ea     configs/prereg_swap_lf_and_anon.md
+# prereg-h      configs/prereg_public_variant.md
+# prereg-ef     configs/prereg_elicitation_fairness.md

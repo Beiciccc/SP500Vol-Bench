@@ -1,0 +1,35 @@
+# AB1 long-doc strategy sweep: does the long-document strategy (S1-S5)
+# materially affect predictive performance on long-form filings?
+# The sweep is computed by scripts/analysis/longdoc_sweep.py.
+
+defaults:
+  - /base
+  - _self_
+
+ablation_id: AB1
+description: "Sweep S1-S5 long-doc strategies on FinBERT/Longformer (and S1-S2 on BERT) × long-form disclosures."
+
+# Models to compare (each is a separately trained model config)
+models:
+  - C2_finbert_s1                   # truncation (lower bound)
+  - C2_finbert_s2                   # chunk-mean
+  - C2_finbert_s3                   # chunk-attention
+  - C2_finbert_s4                   # hierarchical chunk self-attention
+  - C4_longformer                   # S5 Longformer-style; shared with C4 standalone model
+  - C1_bert_s1                      # BERT family: truncation
+  - C1_bert_s2                      # BERT family: chunk-mean
+
+disclosure_subset: long_form        # 10-K + 10-Q only (where long-doc effect is largest)
+
+horizons: [5, 10, 20]
+seeds: [2026, 2027, 2028]
+
+statistics:
+  # Each strategy is compared with S1 truncation of its own family (C2_finbert_s1,
+  # C1_bert_s1) on seed-ensembled forecasts; QLIKE is primary, squared error secondary.
+  # No bootstrap is run.
+  dm_test_vs: S1 truncation within each family (C2_finbert_s1, C1_bert_s1)
+  dm_losses: [qlike, squared_error]
+
+reporting:
+  results_table: results/tables/longdoc_sweep.md   # written by scripts/analysis/longdoc_sweep.py
